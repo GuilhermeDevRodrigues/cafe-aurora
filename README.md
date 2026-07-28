@@ -1,6 +1,6 @@
 # ☕ Café Aurora
 
-Meu primeiro projeto desenvolvido utilizando HTML e CSS.
+Meu segundo projeto desenvolvido utilizando HTML e CSS.
 
 ## 📖 Sobre o projeto
 
